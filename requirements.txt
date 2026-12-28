@@ -1,0 +1,7 @@
+ultralytics>=8.3,<9
+lap>=0.5.12
+opencv-python-headless>=4.10
+streamlit>=1.40,<2
+streamlit-image-coordinates>=0.2,<1
+pandas>=2.2
+numpy>=1.26
